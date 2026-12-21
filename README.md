@@ -9,11 +9,11 @@ tests that show they work. Computer Science graduate, VIT-AP (2026).
 
 ### Projects
 
-**[Aureus](https://github.com/sukantsaumya/aureus)** · [live site](https://bondsexplained.14saumya2004.workers.dev/)\
+**[Aureus](https://github.com/sukantsaumya/aureus)** · [live site](https://aureus.amplify.app/)\
 Indian bonds, T-bills, FDs and gold bonds explained on live market data, in English and Hindi. A Python
 pipeline on GitHub Actions pulls CCIL, IBJA, NSE, OECD and Treasury data every evening, fits Nelson-Siegel
 and Svensson curves, and checks whether a quoted bond price is fair. About 1,100 NSE-listed bonds get their
-own pages. Astro, React and TypeScript on Cloudflare Workers.
+own pages. Astro, React and TypeScript on AWS Amplify.
 
 **[Fixed Income Analysis](https://github.com/sukantsaumya/FixedIncomeAnalysis)** · [live demo](https://fixedincomeanalysis.streamlit.app/)\
 US Treasury yield curves fitted with Nelson-Siegel and Svensson, bond relative value, duration, convexity
@@ -33,7 +33,7 @@ More, including a Parkinson's model that explains its predictions, on
 ### Tools
 
 Python (pandas, NumPy, SciPy, statsmodels, scikit-learn) · SQL · pytest · FastAPI and Flask ·
-TypeScript, React and Astro · GitHub Actions · Cloudflare Workers · Java · learning Flutter
+TypeScript, React and Astro · GitHub Actions · AWS Amplify · Cloudflare Workers · Java · learning Flutter
 
 ### Before this
 
