@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 330" width="846" height="330" role="img" aria-label="India government bond yield curve, 24 Dec 2026. 10-year yield 7.25%.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:12px}</style>
+<text x="0" y="20" fill="#e6edf3" style="font-size:15px;font-weight:600">What India pays to borrow</text>
+<text x="0" y="42" fill="#8b949e">Government bond yields by maturity, 24 Dec 2026</text>
+<text x="846" y="24" text-anchor="end" fill="#3fb950" style="font-size:24px;font-weight:600">7.25%</text>
+<text x="846" y="42" text-anchor="end" fill="#8b949e">10-year</text>
+<line x1="52" x2="822" y1="290.0" y2="290.0" stroke="#21262d"/>
+<text x="42" y="294.0" text-anchor="end" fill="#8b949e">6.0%</text>
+<line x1="52" x2="822" y1="240.5" y2="240.5" stroke="#21262d"/>
+<text x="42" y="244.5" text-anchor="end" fill="#8b949e">6.5%</text>
+<line x1="52" x2="822" y1="191.0" y2="191.0" stroke="#21262d"/>
+<text x="42" y="195.0" text-anchor="end" fill="#8b949e">7.0%</text>
+<line x1="52" x2="822" y1="141.5" y2="141.5" stroke="#21262d"/>
+<text x="42" y="145.5" text-anchor="end" fill="#8b949e">7.5%</text>
+<line x1="52" x2="822" y1="92.0" y2="92.0" stroke="#21262d"/>
+<text x="42" y="96.0" text-anchor="end" fill="#8b949e">8.0%</text>
+<text x="60.2" y="316" text-anchor="middle" fill="#8b949e">3M</text>
+<text x="136.6" y="316" text-anchor="middle" fill="#8b949e">1Y</text>
+<text x="199.8" y="316" text-anchor="middle" fill="#8b949e">2Y</text>
+<text x="325.4" y="316" text-anchor="middle" fill="#8b949e">5Y</text>
+<text x="466.9" y="316" text-anchor="middle" fill="#8b949e">10Y</text>
+<text x="575.4" y="316" text-anchor="middle" fill="#8b949e">15Y</text>
+<text x="820.5" y="316" text-anchor="middle" fill="#8b949e">30Y</text>
+<path d="M60.0 255.3L74.3 251.5L102.4 242.8L125.0 235.1L144.4 228.0L161.7 221.6L177.5 215.7L192.1 210.4L205.7 205.5L218.5 201.1L230.7 197.0L242.3 193.3L253.4 189.9L264.1 186.7L274.4 183.8L284.3 181.1L293.9 178.7L303.2 176.4L312.3 174.3L321.0 172.3L329.6 170.5L338.0 168.8L346.2 167.2L354.2 165.8L362.0 164.4L369.7 163.1L377.2 161.9L384.6 160.8L391.8 159.7L399.0 158.7L406.0 157.7L412.9 156.9L419.6 156.0L426.3 155.2L432.9 154.5L439.4 153.8L445.7 153.1L452.1 152.4L458.3 151.8L464.4 151.3L470.5 150.7L476.5 150.2L482.4 149.7L488.2 149.2L494.0 148.7L499.7 148.3L505.4 147.9L511.0 147.5L516.5 147.1L522.0 146.7L527.4 146.3L532.7 146.0L538.1 145.7L543.3 145.4L548.5 145.0L553.7 144.7L558.8 144.5L563.9 144.2L568.9 143.9L573.9 143.7L578.9 143.4L583.8 143.2L588.6 142.9L593.5 142.7L598.3 142.5L603.0 142.3L607.7 142.1L612.4 141.9L617.1 141.7L621.7 141.5L626.2 141.3L630.8 141.1L635.3 141.0L639.8 140.8L644.2 140.6L648.7 140.5L653.1 140.3L657.4 140.2L661.8 140.0L666.1 139.9L670.4 139.7L674.6 139.6L678.8 139.5L683.1 139.3L687.2 139.2L691.4 139.1L695.5 139.0L699.6 138.8L703.7 138.7L707.8 138.6L711.8 138.5L715.8 138.4L719.8 138.3L723.8 138.2L727.7 138.1L731.7 138.0L735.6 137.9L739.5 137.8L743.3 137.7L747.2 137.6L751.0 137.5L754.8 137.4L758.6 137.3L762.4 137.3L766.1 137.2L769.9 137.1L773.6 137.0L777.3 136.9L781.0 136.8L784.7 136.8L788.3 136.7L791.9 136.6L795.6 136.6L799.2 136.5L802.8 136.4L806.3 136.4L809.9 136.3L813.4 136.2" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="60.0" cy="279.3" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="91.6" cy="226.6" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="136.3" cy="217.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="172.1" cy="219.8" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="308.5" cy="178.0" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="455.1" cy="166.1" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="565.9" cy="150.5" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="813.7" cy="119.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+</svg>

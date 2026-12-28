@@ -1,0 +1,24 @@
+name: Yield curve
+
+# Aureus commits fresh market data late in the evening (UTC); redraw the chart after that.
+on:
+  schedule:
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 update_curve.py
+      - name: Commit if the curve moved
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "Yield curve $(date -u +%F)"; git push; }

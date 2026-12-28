@@ -1,41 +1,84 @@
-## Hi, I'm Sukant Saumya
+# Hi, I'm Sukant Saumya 👋
 
-Python developer in Bangalore. I build quantitative-finance tools and machine-learning systems, and the
-tests that show they work. Computer Science graduate, VIT-AP (2026).
+**Python developer in Bangalore.** I build quantitative-finance tools and machine-learning systems, and the tests that show they work.
 
-**Open to** Python, ML and data roles · longer term, quant.
+<a href="https://saumyaportfolio.live"><img src="https://img.shields.io/badge/Portfolio-1a7f37?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/sukantsaumya/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a> <a href="mailto:14saumya2004@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
-[Portfolio](https://saumyaportfolio.live) · [LinkedIn](https://www.linkedin.com/in/sukantsaumya/) · [Email](mailto:14saumya2004@gmail.com)
+- 💼 Open to **Python, ML and data roles**; longer term, quant
+- 🔭 Working on [Aureus](https://github.com/sukantsaumya/aureus), Indian bonds in plain language
+- 🎓 Computer Science graduate, VIT-AP (2026)
+- ✍️ Wrote 10+ articles for GeeksforGeeks
 
-### Projects
+## Projects
 
-**[Aureus](https://github.com/sukantsaumya/aureus)** · [live site](https://aureus.amplify.app/)\
-Indian bonds, T-bills, FDs and gold bonds explained on live market data, in English and Hindi. A Python
-pipeline on GitHub Actions pulls CCIL, IBJA, NSE, OECD and Treasury data every evening, fits Nelson-Siegel
-and Svensson curves, and checks whether a quoted bond price is fair. About 1,100 NSE-listed bonds get their
-own pages. Astro, React and TypeScript on AWS Amplify.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>🏛️ <a href="https://github.com/sukantsaumya/aureus">Aureus</a></h4>
+<p>Indian bonds, T-bills, FDs and gold bonds explained on live market data, in English and Hindi. Checks whether a quoted bond price is fair.</p>
+<p><code>Python</code> <code>Astro</code> <code>React</code> <code>AWS</code></p>
+<p><a href="https://aureus.amplify.app/"><b>Live demo →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>📈 <a href="https://github.com/sukantsaumya/FixedIncomeAnalysis">Fixed Income Analysis</a></h4>
+<p>US Treasury yield curves, bond relative value, duration and convexity, and GARCH volatility forecasts.</p>
+<p><code>Python</code> <code>Streamlit</code></p>
+<p><a href="https://fixedincomeanalysis.streamlit.app/"><b>Live demo →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>⚖️ <a href="https://github.com/sukantsaumya/Statistical_Arbitrage_Project">Statistical Arbitrage</a></h4>
+<p>Finds cointegrated stocks, trades the spread in an event-driven backtester, and reports Sharpe, drawdown and CAGR.</p>
+<p><code>Python</code> <code>Flask</code></p>
+<p><a href="https://arbitra-lab.onrender.com"><b>Live demo →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>🧮 <a href="https://github.com/sukantsaumya/dcf">DCF Lab</a></h4>
+<p>Values any US-listed company from its 10-K filings, with reverse DCF, scenarios and a slider for every assumption.</p>
+<p><code>Python</code> <code>SEC XBRL</code></p>
+<p><a href="https://segment-revenue-forecaster.onrender.com/"><b>Live demo →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🔮 <a href="https://github.com/sukantsaumya/moirata">Moirata</a></h4>
+<p>A prediction-market exchange from scratch: matching engine, live market data, arbitrage bot and mobile app.</p>
+<p><code>Java</code> <code>Redis</code> <code>Flutter</code></p>
+<p><a href="https://moirata.amplify.app"><b>Live demo →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>📬 <a href="https://github.com/sukantsaumya/AiMailHelperr">AI Mail Helper</a></h4>
+<p>An email agent you steer with editable prompts. Sorts the inbox, pulls out action items and drafts replies.</p>
+<p><code>FastAPI</code> <code>React</code> <code>Gemini</code></p>
+<p><a href="https://ai-mail-helperr.vercel.app"><b>Live demo →</b></a></p>
+</td>
+</tr>
+</table>
 
-**[Fixed Income Analysis](https://github.com/sukantsaumya/FixedIncomeAnalysis)** · [live demo](https://fixedincomeanalysis.streamlit.app/)\
-US Treasury yield curves fitted with Nelson-Siegel and Svensson, bond relative value, duration, convexity
-and key rate durations, and GARCH(1,1) volatility forecasts, in a Streamlit dashboard.
+## India's yield curve
 
-**[Statistical Arbitrage](https://github.com/sukantsaumya/Statistical_Arbitrage_Project)** · [live demo](https://arbitra-lab.onrender.com)\
-Pairs trading: finds cointegrated stocks (Engle-Granger and Johansen), trades the spread in an event-driven
-backtester and reports Sharpe ratio, drawdown and CAGR. Flask web app and CLI.
+<a href="https://aureus.amplify.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/curve-dark.svg">
+    <img src="assets/curve-light.svg" width="100%" alt="Latest Indian government bond yield curve">
+  </picture>
+</a>
 
-**[AI Mail Helper](https://github.com/sukantsaumya/AiMailHelperr)** · [live demo](https://ai-mail-helperr.vercel.app)\
-An email agent you steer with editable prompts: it sorts the inbox, pulls out action items and drafts
-replies with Gemini. FastAPI and React.
+<sub>Redrawn daily by [a small script](https://github.com/sukantsaumya/sukantsaumya/blob/main/update_curve.py) from the CCIL yields Aureus collects. Dots are bonds, the line is a Nelson-Siegel fit.</sub>
 
-More, including a Parkinson's model that explains its predictions, on
-[my portfolio](https://saumyaportfolio.live/projects/).
+## Tools
 
-### Tools
-
-Python (pandas, NumPy, SciPy, statsmodels, scikit-learn) · SQL · pytest · FastAPI and Flask ·
-TypeScript, React and Astro · GitHub Actions · AWS Amplify · Cloudflare Workers · Java · learning Flutter
-
-### Before this
-
-Technical content writer at GeeksforGeeks (10+ published articles) · data analyst intern at Intrain Tech
-(loan-risk model data pipeline) · technical team at Google Developer Student Club, VIT-AP.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Flask-3B3F42?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
