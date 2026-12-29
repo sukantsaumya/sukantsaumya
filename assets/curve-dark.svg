@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 330" width="846" height="330" role="img" aria-label="India government bond yield curve, 24 Dec 2026. 10-year yield 7.25%.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 330" width="846" height="330" role="img" aria-label="India government bond yield curve, 28 Dec 2026. 10-year yield 7.27%.">
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:12px}</style>
 <text x="0" y="20" fill="#e6edf3" style="font-size:15px;font-weight:600">What India pays to borrow</text>
-<text x="0" y="42" fill="#8b949e">Government bond yields by maturity, 24 Dec 2026</text>
-<text x="846" y="24" text-anchor="end" fill="#3fb950" style="font-size:24px;font-weight:600">7.25%</text>
+<text x="0" y="42" fill="#8b949e">Government bond yields by maturity, 28 Dec 2026</text>
+<text x="846" y="24" text-anchor="end" fill="#3fb950" style="font-size:24px;font-weight:600">7.27%</text>
 <text x="846" y="42" text-anchor="end" fill="#8b949e">10-year</text>
 <line x1="52" x2="822" y1="290.0" y2="290.0" stroke="#21262d"/>
 <text x="42" y="294.0" text-anchor="end" fill="#8b949e">6.0%</text>
@@ -14,20 +14,20 @@
 <text x="42" y="145.5" text-anchor="end" fill="#8b949e">7.5%</text>
 <line x1="52" x2="822" y1="92.0" y2="92.0" stroke="#21262d"/>
 <text x="42" y="96.0" text-anchor="end" fill="#8b949e">8.0%</text>
-<text x="60.2" y="316" text-anchor="middle" fill="#8b949e">3M</text>
-<text x="136.6" y="316" text-anchor="middle" fill="#8b949e">1Y</text>
-<text x="199.8" y="316" text-anchor="middle" fill="#8b949e">2Y</text>
-<text x="325.4" y="316" text-anchor="middle" fill="#8b949e">5Y</text>
-<text x="466.9" y="316" text-anchor="middle" fill="#8b949e">10Y</text>
-<text x="575.4" y="316" text-anchor="middle" fill="#8b949e">15Y</text>
-<text x="820.5" y="316" text-anchor="middle" fill="#8b949e">30Y</text>
-<path d="M60.0 255.3L74.3 251.5L102.4 242.8L125.0 235.1L144.4 228.0L161.7 221.6L177.5 215.7L192.1 210.4L205.7 205.5L218.5 201.1L230.7 197.0L242.3 193.3L253.4 189.9L264.1 186.7L274.4 183.8L284.3 181.1L293.9 178.7L303.2 176.4L312.3 174.3L321.0 172.3L329.6 170.5L338.0 168.8L346.2 167.2L354.2 165.8L362.0 164.4L369.7 163.1L377.2 161.9L384.6 160.8L391.8 159.7L399.0 158.7L406.0 157.7L412.9 156.9L419.6 156.0L426.3 155.2L432.9 154.5L439.4 153.8L445.7 153.1L452.1 152.4L458.3 151.8L464.4 151.3L470.5 150.7L476.5 150.2L482.4 149.7L488.2 149.2L494.0 148.7L499.7 148.3L505.4 147.9L511.0 147.5L516.5 147.1L522.0 146.7L527.4 146.3L532.7 146.0L538.1 145.7L543.3 145.4L548.5 145.0L553.7 144.7L558.8 144.5L563.9 144.2L568.9 143.9L573.9 143.7L578.9 143.4L583.8 143.2L588.6 142.9L593.5 142.7L598.3 142.5L603.0 142.3L607.7 142.1L612.4 141.9L617.1 141.7L621.7 141.5L626.2 141.3L630.8 141.1L635.3 141.0L639.8 140.8L644.2 140.6L648.7 140.5L653.1 140.3L657.4 140.2L661.8 140.0L666.1 139.9L670.4 139.7L674.6 139.6L678.8 139.5L683.1 139.3L687.2 139.2L691.4 139.1L695.5 139.0L699.6 138.8L703.7 138.7L707.8 138.6L711.8 138.5L715.8 138.4L719.8 138.3L723.8 138.2L727.7 138.1L731.7 138.0L735.6 137.9L739.5 137.8L743.3 137.7L747.2 137.6L751.0 137.5L754.8 137.4L758.6 137.3L762.4 137.3L766.1 137.2L769.9 137.1L773.6 137.0L777.3 136.9L781.0 136.8L784.7 136.8L788.3 136.7L791.9 136.6L795.6 136.6L799.2 136.5L802.8 136.4L806.3 136.4L809.9 136.3L813.4 136.2" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round"/>
-<circle cx="60.0" cy="279.3" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="91.6" cy="226.6" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="136.3" cy="217.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="172.1" cy="219.8" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="308.5" cy="178.0" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="455.1" cy="166.1" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="565.9" cy="150.5" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="813.7" cy="119.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<text x="61.7" y="316" text-anchor="middle" fill="#8b949e">3M</text>
+<text x="137.9" y="316" text-anchor="middle" fill="#8b949e">1Y</text>
+<text x="201.1" y="316" text-anchor="middle" fill="#8b949e">2Y</text>
+<text x="326.4" y="316" text-anchor="middle" fill="#8b949e">5Y</text>
+<text x="467.6" y="316" text-anchor="middle" fill="#8b949e">10Y</text>
+<text x="576.0" y="316" text-anchor="middle" fill="#8b949e">15Y</text>
+<text x="820.6" y="316" text-anchor="middle" fill="#8b949e">30Y</text>
+<path d="M59.9 264.0L75.8 255.4L103.9 239.8L126.4 227.1L145.7 216.5L163.0 207.8L178.8 200.4L193.4 194.2L207.0 189.0L219.8 184.5L231.9 180.7L243.5 177.4L254.6 174.5L265.2 172.0L275.5 169.8L285.4 167.8L295.0 166.1L304.3 164.5L313.3 163.1L322.1 161.9L330.7 160.7L339.0 159.7L347.2 158.7L355.2 157.9L363.0 157.1L370.7 156.3L378.2 155.7L385.5 155.0L392.8 154.4L399.9 153.9L406.9 153.4L413.7 152.9L420.5 152.5L427.2 152.0L433.7 151.6L440.2 151.3L446.6 150.9L452.9 150.6L459.1 150.3L465.2 150.0L471.2 149.7L477.2 149.4L483.1 149.1L489.0 148.9L494.7 148.6L500.4 148.4L506.1 148.2L511.7 148.0L517.2 147.8L522.7 147.6L528.1 147.4L533.4 147.2L538.7 147.1L544.0 146.9L549.2 146.8L554.3 146.6L559.5 146.4L564.5 146.3L569.5 146.2L574.5 146.0L579.5 145.9L584.4 145.8L589.2 145.7L594.0 145.6L598.8 145.5L603.6 145.3L608.3 145.2L612.9 145.1L617.6 145.0L622.2 144.9L626.7 144.8L631.3 144.7L635.8 144.7L640.3 144.6L644.7 144.5L649.1 144.4L653.5 144.3L657.9 144.3L662.2 144.2L666.5 144.1L670.8 144.0L675.0 144.0L679.2 143.9L683.5 143.8L687.6 143.8L691.8 143.7L695.9 143.6L700.0 143.6L704.1 143.5L708.1 143.5L712.1 143.4L716.2 143.4L720.1 143.3L724.1 143.2L728.0 143.2L732.0 143.1L735.9 143.1L739.8 143.0L743.6 143.0L747.5 142.9L751.3 142.9L755.1 142.9L758.9 142.8L762.7 142.8L766.4 142.7L770.1 142.7L773.9 142.6L777.5 142.6L781.2 142.6L784.9 142.5L788.5 142.5L792.2 142.5L795.8 142.4L799.4 142.4L803.0 142.3L806.5 142.3L810.1 142.3L813.6 142.2" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="59.9" cy="279.3" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="91.9" cy="226.6" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="136.9" cy="217.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="172.8" cy="203.8" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="309.2" cy="177.3" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="455.7" cy="164.4" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="566.2" cy="148.7" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+<circle cx="813.8" cy="119.4" r="4.5" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
 </svg>
